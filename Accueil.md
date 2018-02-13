@@ -1,4 +1,4 @@
-# Design Journal
+# Journal de conception
 
 Bienvenue dans mon *Design Journal* sur le jeu Pastiche. J'ai séparé ce document en cinq parties; le développement, le premier prototype, le deuxième prototype, le troisième prototype et le jeu final. 
 
