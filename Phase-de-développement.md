@@ -1,4 +1,4 @@
-*Avant tout, je tiens à dire que mon but avec ce projet est de reconstruire le jeu. En effet, je trouve les types de jeu **Bubble Puzzle** un peu ennuyant et sans intérêt. Bien que je comprends son utilité à bien transmettre des notions de bases pour la conception de jeu dans **Unity**, je désire avant tout à **recréer** le jeu de façon expérimentale.*
+***Notes:** Avant tout, je tiens à dire que mon but avec ce projet est de reconstruire le jeu. En effet, je trouve les types de jeu **Bubble Puzzle** un peu ennuyant et sans intérêt. Bien que je comprends son utilité à bien transmettre des notions de bases pour la conception de jeu dans **Unity**, je désire avant tout à **recréer** le jeu de façon expérimentale. Cette notion de direction du projet m'est venu après avoir sorti ces idées*
 
 # Idées
 
@@ -14,7 +14,9 @@ Une version plus dynamique qui exploiterait la 3D en profondeur. Le concept sera
 
 #### Obstacles
 
-Je vois cette idée plus réalisable dans un environnement 2D. Le jeu aurait la même allure qu'un bubble puzzle traditionnel, toutefois, cela serait un mélanger en même temps du jeu *Brick*. Cela dit, en même temps que les boules de couleurs s'accumulent sur le mur du haut, des plateformes passent entre ce mur et le canon du joueur. Si une boule touche une plateforme, cette dernière y restera collée et sortira de l'écran avec la plateforme. On pourrait imaginer une mécanique de jeu semblable a **[Color Switch](https://www.youtube.com/watch?v=Q0hMINEUlG8)**, où certaine plateforme de couleur peuvent laisser passer/ignore le passage de boules aux couleurs identiques. La difficulté augmenterait en fonction du nombre et du mouvement des plateformes. 
+Je vois cette idée plus réalisable dans un environnement 2D. Le jeu aurait la même allure qu'un bubble puzzle traditionnel, toutefois, cela serait un mélanger en même temps du jeu *Brick*. Cela dit, en même temps que les boules de couleurs s'accumulent sur le mur du haut, des plateformes passent entre ce mur et le canon du joueur. Si une boule touche une plateforme, cette dernière y restera collée et sortira de l'écran avec la plateforme. On pourrait imaginer une mécanique de jeu semblable a **[Color Switch](https://www.youtube.com/watch?v=Q0hMINEUlG8)**, où certaine plateforme de couleur peuvent laisser passer/ignore le passage de boules aux couleurs identiques. La difficulté augmenterait en fonction du nombre et du mouvement des plateformes.
+
+ 
 
  
 
