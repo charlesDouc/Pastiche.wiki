@@ -35,3 +35,4 @@ Je suis conscient des contraintes du projet, mais je tiens tout de même à exp�
 Pour ce projet, je veux bâtir un jeu différent de ce que j'ai l'habitude de créer. Aussi, j'ai toujours trouvé étrange que le jeu développé en classe réside dans un environnement 3D. Cela dit, le **Bubble Puzzle**, au stade où il est présentement, n'exploite en aucun cas la troisième dimension. Toutefois, bien que ce type de jeu est normalement développé dans un environnement 2D, je crois pouvoir trouver une façon de le démontrer en 3D. 
 
 En ce moment, les contrôles sont très rigides. **Gauche. Droite. Tirer.** De plus, le joueur n'a pas le pouvoir de modifier la puissance de lancer du canon (cela pourrait être résolu avec le temps que la barre espace reste enfoncée). Ce n'est pas nécessairement quelque chose que je veux implémenter, mais je veux réviser les contrôles afin de rendre l'expérience plus unique.
+
