@@ -36,3 +36,7 @@ Pour ce projet, je veux bâtir un jeu différent de ce que j'ai l'habitude de cr
 
 En ce moment, les contrôles sont très rigides. **Gauche. Droite. Tirer.** De plus, le joueur n'a pas le pouvoir de modifier la puissance de lancer du canon (cela pourrait être résolu avec le temps que la barre espace reste enfoncée). Ce n'est pas nécessairement quelque chose que je veux implémenter, mais je veux réviser les contrôles afin de rendre l'expérience plus unique.
 
+Pour le style, j'aimerais exploiter un esthétique qui m'a toujours attiré, mais que je n'ai jamais eu l'occasion d'appliquer. Un style plus rétro et terminal. Peut-être créer un interface **«cadré»** comme il était l'habitude dans les plus vieux jeux (surtout des points and clics), où l'écran est divisé en deux; une zone pour les visuels et une autre pour les textes. Il en est de même pour les populaires jeux Lucas Arts.
+
+ 
+
