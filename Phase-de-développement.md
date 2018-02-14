@@ -44,7 +44,7 @@ Pour le style, j'aimerais exploiter un esthétique qui m'a toujours attiré, mai
 
 Par contre, ces jeux utilisant le *SCUMM* demeurent principalement des **Points and Clicks**. L'idée peut sembler intéressante, mais je crois que ce type de jeu n'est pas compatible avec un **Bubble Puzzle**. Cette division de l'écran était toutefois aussi utiliser dans les jeux RPG basé sur les commandes de texte. L'interaction avec l'utilisateur est basé seulement sur le texte. Par contre, il est possible pour le joueurs de voir ses actions réalisé sur un visuel.
 
-![](https://github.com/charlesDouc/Pastiche/blob/master/Screenshots/ref_2.gif)
+![](https://github.com/charlesDouc/Pastiche/blob/master/Screenshots/ref_2.png)
 
 *[Terminus](http://web.mit.edu/mprat/Public/web/Terminus/Web/main.html)*
 
