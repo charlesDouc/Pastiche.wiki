@@ -38,8 +38,9 @@ En ce moment, les contrôles sont très rigides. **Gauche. Droite. Tirer.** De p
 
 Pour le style, j'aimerais exploiter un esthétique qui m'a toujours attiré, mais que je n'ai jamais eu l'occasion d'appliquer. Un style plus rétro et terminal. Peut-être créer un interface **«cadré»** comme il était l'habitude dans les plus vieux jeux (surtout des points and clics), où l'écran est divisé en deux; une zone pour les visuels et une autre pour les textes (autrement dit un *SCUMM interface*). Plusieurs jeux utilisaient cette division, comme il en était le cas pour ceux développés par Lucas Arts.
 
-![]()
+![](https://github.com/charlesDouc/Pastiche/blob/master/Screenshots/ref_1.gif)
+*Lucas Arts, The Secret of Monkey Island, 1990
+
 ![]()
 
  
-
