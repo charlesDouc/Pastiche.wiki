@@ -1,4 +1,4 @@
-***Notes:** Avant tout, je tiens à dire que mon but avec ce projet est de reconstruire le jeu. En effet, je trouve les types de jeu **Bubble Puzzle** un peu ennuyant et sans intérêt. Bien que je comprends son utilité à bien transmettre des notions de bases pour la conception de jeu dans **Unity**, je désire avant tout à **recréer** le jeu de façon expérimentale. Cette nouvelle notion de direction du projet m'est venu après avoir sorti ces idées*
+***Notes:** Avant tout, je tiens à dire que mon but avec ce projet est de reconstruire le jeu. En effet, je trouve les types de jeu **Bubble Puzzle** un peu ennuyant et sans intérêt. Bien que je comprends son utilité à bien transmettre des notions de bases pour la conception de jeu dans **Unity**, je désire avant tout à **recréer** le jeu de façon expérimentale. Cette nouvelle notion de direction du projet m'est venue après avoir sorti ces idées.*
 
 # Idées
 
@@ -18,7 +18,7 @@ Je vois cette idée plus réalisable dans un environnement 2D. Le jeu aurait la 
 
 #### Sphère
 
-Dans cette version, le canon tourne autour d'une sphère centrale. Les boules s'y accumulent comme dans le jeu traditionnel. Lorsque le temps touche à sa fin, la sphère centrale explose et l'on se dirige de l'avant dans l'espace jusqu'au prochain niveau. Ces prochaines épreuves peuvent se différencier  par une sphère qui bouge et qui ne reste pas fixe au centre de l'écran ou par l'utilisation de plusieurs sphères opérant des séquences de mouvements variées. 
+Dans cette version, le canon tourne autour d'une sphère centrale. Les boules s'y accumulent comme dans le jeu traditionnel. Lorsque le temps touche à sa fin, la sphère centrale explose et l'on se dirige de l'avant dans l'espace jusqu'au prochain niveau. Ces prochaines épreuves peuvent se différencier  par une sphère qui bouge et qui ne reste pas fixe au centre de l'écran ou par l'utilisation de plusieurs sphères opérant des séquences de mouvements variés. 
 
 #### La forge
 
@@ -34,4 +34,4 @@ Je suis conscient des contraintes du projet, mais je tiens tout de même à exp�
 
 Pour ce projet, je veux bâtir un jeu différent de ce que j'ai l'habitude de créer. Aussi, j'ai toujours trouvé étrange que le jeu développé en classe réside dans un environnement 3D. Cela dit, le **Bubble Puzzle**, au stade où il est présentement, n'exploite en aucun cas la troisième dimension. Toutefois, bien que ce type de jeu est normalement développé dans un environnement 2D, je crois pouvoir trouver une façon de le démontrer en 3D. 
 
-En ce moment, les contrôles sont très rigides. **Gauche. Droite. Tirer.** De plus, le joueur n'a pas le pouvoir de modifier la puissance de lancer du canon (cela pourrait être résolu avec le temps que la bar espace reste enfoncée). 
+En ce moment, les contrôles sont très rigides. **Gauche. Droite. Tirer.** De plus, le joueur n'a pas le pouvoir de modifier la puissance de lancer du canon (cela pourrait être résolu avec le temps que la barre espace reste enfoncée).
