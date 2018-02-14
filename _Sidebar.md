@@ -1,6 +1,6 @@
 [**Journal de conception**](https://github.com/charlesDouc/Pastiche/wiki)
 * [**Phase de recherche**](https://github.com/charlesDouc/Pastiche/wiki/Phase-de-recherche)
-* **Premier prototype**
+* [**Premier prototype**](https://github.com/charlesDouc/Pastiche/wiki/Premier-prototype)
 * **Deuxième prototype**
 * **Troisième prototype**
 * **Jeu final**
