@@ -28,8 +28,10 @@ Ce concept met de l'avant la rapidité et les réflexes du joueur. Le canon se t
 
 Alors voilà. Après avoir entamé mes esquisses sur ces idées afin de décider laquelle sera la plus attirante ou la plus amusante, je me suis vite rendu compte qu'aucune d'entre elles ne m'attire réellement. À cet instant, j'ai pris la décision de larguer toutes mes planches réalisées jusqu'à présent et de revenir sur ma conceptualisation. En effet, le grand problème avec mes propositions était qu'elles ne se différenciaient pas vraiment d'un jeu traditionnel de **Bubble Puzzle**. Bien que je comprends l'utilité d'apprendre les notions de base de Unity grâce à son gameplay simpliste, je ne suis pas intéressé à cloner ce type de jeu comme cela a été fait des centaines de fois sur le marché. 
 
-Je suis conscient des contraintes du projet, mais je tiens tout de même à expérimenter sur les mécaniques du jeu afin d'offrir un **Bubble Puzzle** unique. Cela aura sans nul doute comme conséquence de devoir recommencer le jeu du début (de ne pas utiliser le travail fait en classe jusqu'à présent). Toutefois, j'ai confiance en mes habiletés dans Unity. De recommencer du début ne me fait pas peur. 
+Je suis conscient des contraintes du projet, mais je tiens tout de même à expérimenter sur les mécaniques du jeu afin d'offrir un **Bubble Puzzle** unique. Cela aura sans nul doute comme conséquence de devoir recommencer le jeu du début (de ne pas utiliser le travail fait en classe jusqu'à présent). Toutefois, j'ai confiance en mes habiletés dans Unity. De recommencer du début n'est pas un problème.
 
-# Détruire pour mieux rebâtir
+# Nouvelle proposition
 
-Avant de me lancer sur une nouvelle proposition, je tenais à détruire le jeu bâti jusqu'à présent. Bon, peut-être détruire est un mot trop fort, mais disons que rendre le jeu injouable serait plus approprié.
+Pour ce projet, je veux bâtir un jeu différent de ce que j'ai l'habitude de créer. Aussi, j'ai toujours trouvé étrange que le jeu développé en classe réside dans un environnement 3D. Cela dit, le **Bubble Puzzle**, au stade où il est présentement, n'exploite en aucun cas la troisième dimension. Toutefois, bien que ce type de jeu est normalement développé dans un environnement 2D, je crois pouvoir trouver une façon de le démontrer en 3D. 
+
+En ce moment, les contrôles sont très rigides. **Gauche. Droite. Tirer.** De plus, le joueur n'a pas le pouvoir de modifier la puissance de lancer du canon (cela pourrait être résolu avec le temps que la bar espace reste enfoncée). 
