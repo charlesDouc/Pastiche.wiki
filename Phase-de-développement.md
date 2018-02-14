@@ -19,9 +19,11 @@ Je vois cette idée plus réalisable dans un environnement 2D. Le jeu aurait la 
 #### Sphère
 
 Dans cette version, le canon tourne autour d'une sphère centrale. Les boules s'y accumulent comme dans le jeu traditionnel. Lorsque le temps touche à sa fin, la sphère centrale explose et l'on se dirige de l'avant dans l'espace jusqu'au prochain niveau. Ces prochaines épreuves peuvent se différencier  par une sphère qui bougent et qui ne reste pas fixe au centre de l'écran ou par l'utilisation de plusieurs sphères opérant des séquences de mouvements variées. 
- 
 
- 
+#### La forge
 
-
+Ce concept met de l'avant la rapidité et les réflexes du joueur. Le canon se trouve ici à gauche de l'écran et avance vers la droite. Un mur de balles bloque le passage et c'est au joueur de libérer le chemin avant que le canon fonce dans l'impasse. Le contexte serait dans une mine ou le canon est en fait l'embout d'une forge géante. Après trois niveaux qui s'accélère à chaque checkpoint, la forge aboutit dans une salle remplie de pierres précieuses. Il serait intéressant d'avoir en plus des effets sonores et une bande son qui renforcerait l'ambiance stressante et le rythme du jeu. 
  
+# Meh...
+
+Alors voilà. Après avoir entamé mes esquisses sur ces idées afin de décider laquelle sera la plus attirante ou la plus amusante, je me suis vite rendu compte qu'aucune d'entre elles m'attirent réellement. 
