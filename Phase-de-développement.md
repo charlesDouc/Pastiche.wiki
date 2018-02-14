@@ -26,4 +26,10 @@ Ce concept met de l'avant la rapidité et les réflexes du joueur. Le canon se t
  
 # Meh...
 
-Alors voilà. Après avoir entamé mes esquisses sur ces idées afin de décider laquelle sera la plus attirante ou la plus amusante, je me suis vite rendu compte qu'aucune d'entre elles m'attirent réellement. 
+Alors voilà. Après avoir entamé mes esquisses sur ces idées afin de décider laquelle sera la plus attirante ou la plus amusante, je me suis vite rendu compte qu'aucune d'entre elles m'attirent réellement. À cet instant, j'ai pris la décision de larguer toutes mes planches réalisées jusqu'à présent et de revenir sur ma conceptualisation. En effet, le grand problème avec mes propositions était qu'elles ne se différenciaient pas vraiment d'un jeu traditionnel de **Bubble Puzzle**. Bien que je comprends l'utilité d'apprendre les notions de base de Unity grâce à son gameplay simpliste, je ne suis pas intéresser à cloner ce type de jeu comme cela a été fait des centaines de fois sur le marché. 
+
+Je suis conscient des contraintes du projet, mais je tiens tout de même à expérimenter sur les mécaniques du jeu afin d'offrir un **Bubble Puzzle** unique. Cela aura sans nul doute comme conséquence de devoir recommencer le jeu du début (de ne pas utiliser le travaille fait en classe jusqu'à présent). Toutefois, j'ai confiance en mes habiletés dans Unity. De recommencer du début ne me fait pas peur. 
+
+# Détruire pour mieux rebâtir
+
+  
