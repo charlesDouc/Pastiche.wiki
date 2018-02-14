@@ -1,5 +1,5 @@
 [**Journal de conception**](https://github.com/charlesDouc/Pastiche/wiki)
-* [**Phase de développement**](https://github.com/charlesDouc/Pastiche/wiki/Phase-de-d%C3%A9veloppement)
+* [**Phase de recherche**](https://github.com/charlesDouc/Pastiche/wiki/Phase-de-recherche)
 * **Premier prototype**
 * **Deuxième prototype**
 * **Troisième prototype**
