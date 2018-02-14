@@ -1,8 +1,8 @@
 # Journal de conception
 
-Bienvenue dans mon *Design Journal* sur le jeu Pastiche. J'ai séparé ce document en cinq parties; le développement, le premier prototype, le deuxième prototype, le troisième prototype et le jeu final. 
+Bienvenue dans mon *Design Journal* sur le jeu Pastiche. J'ai séparé ce document en cinq parties; la recherche, le premier prototype, le deuxième prototype, le troisième prototype et le jeu final. 
 
-* [Phase de développement](https://github.com/charlesDouc/Pastiche/wiki/Phase-de-développement)
+* [Phase de recherche](https://github.com/charlesDouc/Pastiche/wiki/Phase-de-recherche)
 * Premier prototype
 * Deuxième prototype (Alpha test)
 * Troisième prototype (Beta test)
