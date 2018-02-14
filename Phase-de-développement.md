@@ -36,11 +36,17 @@ Pour ce projet, je veux bâtir un jeu différent de ce que j'ai l'habitude de cr
 
 En ce moment, les contrôles sont très rigides. **Gauche. Droite. Tirer.** De plus, le joueur n'a pas le pouvoir de modifier la puissance de lancer du canon (cela pourrait être résolu avec le temps que la barre espace reste enfoncée). Ce n'est pas nécessairement quelque chose que je veux implémenter, mais je veux réviser les contrôles afin de rendre l'expérience plus unique.
 
-Pour le style, j'aimerais exploiter un esthétique qui m'a toujours attiré, mais que je n'ai jamais eu l'occasion d'appliquer. Un style plus rétro et terminal. Peut-être créer un interface **«cadré»** comme il était l'habitude dans les plus vieux jeux (surtout des points and clics), où l'écran est divisé en deux; une zone pour les visuels et une autre pour les textes (autrement dit un *SCUMM interface*). Plusieurs jeux utilisaient cette division, comme il en était le cas pour ceux développés par Lucas Arts.
+Pour le style, j'aimerais exploiter un esthétique qui m'a toujours attiré, mais que je n'ai jamais eu l'occasion d'appliquer. Un style plus rétro et terminal. Peut-être créer un interface **«cadré»** comme il était l'habitude dans les plus vieux jeux, où l'écran est divisé en deux; une zone pour les visuels et une autre pour les textes (autrement dit un *SCUMM interface*). Plusieurs jeux utilisaient cette division, comme il en était le cas pour ceux développés par Lucas Arts.
 
 ![](https://github.com/charlesDouc/Pastiche/blob/master/Screenshots/ref_1.gif)
-*Lucas Arts, The Secret of Monkey Island, 1990
 
-![]()
+*Lucas Arts, The Secret of Monkey Island, 1990*
 
+Par contre, ces jeux utilisant le *SCUMM* demeurent principalement des **Points and Clicks**. L'idée peut sembler intéressante, mais je crois que ce type de jeu n'est pas compatible avec un **Bubble Puzzle**. Cette division de l'écran était toutefois aussi utiliser dans les jeux RPG basé sur les commandes de texte. L'interaction avec l'utilisateur est basé seulement sur le texte. Par contre, il est possible pour le joueurs de voir ses actions réalisé sur un visuel.
+
+![](https://github.com/charlesDouc/Pastiche/blob/master/Screenshots/ref_2.gif)
+
+*[Terminus](http://web.mit.edu/mprat/Public/web/Terminus/Web/main.html)*
+
+Et c'est à ce moment que les choses deviennent intéressantes. Peut-être que cela paraît absurde, mais je ne connais pas personnellement de **Bubble Puzzle** utilisant une mécanique de jeu centrée sur des lignes de commande. 
  
