@@ -3,7 +3,7 @@
 Bienvenue dans mon *Design Journal* sur le jeu Pastiche. J'ai séparé ce document en cinq parties; la recherche, le premier prototype, le deuxième prototype, le troisième prototype et le jeu final. 
 
 * [Phase de recherche](https://github.com/charlesDouc/Pastiche/wiki/Phase-de-recherche)
-* Premier prototype
+* [Premier prototype](https://github.com/charlesDouc/Pastiche/wiki/Premier-prototype)
 * Deuxième prototype (Alpha test)
 * Troisième prototype (Beta test)
 * Jeu final 
