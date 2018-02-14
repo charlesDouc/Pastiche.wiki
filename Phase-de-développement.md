@@ -1,4 +1,4 @@
-***Notes:** Avant tout, je tiens à dire que mon but avec ce projet est de reconstruire le jeu. En effet, je trouve les types de jeu **Bubble Puzzle** un peu ennuyant et sans intérêt. Bien que je comprends son utilité à bien transmettre des notions de bases pour la conception de jeu dans **Unity**, je désire avant tout à **recréer** le jeu de façon expérimentale. Cette notion de direction du projet m'est venu après avoir sorti ces idées*
+***Notes:** Avant tout, je tiens à dire que mon but avec ce projet est de reconstruire le jeu. En effet, je trouve les types de jeu **Bubble Puzzle** un peu ennuyant et sans intérêt. Bien que je comprends son utilité à bien transmettre des notions de bases pour la conception de jeu dans **Unity**, je désire avant tout à **recréer** le jeu de façon expérimentale. Cette nouvelle notion de direction du projet m'est venu après avoir sorti ces idées*
 
 # Idées
 
@@ -16,6 +16,9 @@ Une version plus dynamique qui exploiterait la 3D en profondeur. Le concept sera
 
 Je vois cette idée plus réalisable dans un environnement 2D. Le jeu aurait la même allure qu'un bubble puzzle traditionnel, toutefois, cela serait un mélanger en même temps du jeu *Brick*. Cela dit, en même temps que les boules de couleurs s'accumulent sur le mur du haut, des plateformes passent entre ce mur et le canon du joueur. Si une boule touche une plateforme, cette dernière y restera collée et sortira de l'écran avec la plateforme. On pourrait imaginer une mécanique de jeu semblable a **[Color Switch](https://www.youtube.com/watch?v=Q0hMINEUlG8)**, où certaine plateforme de couleur peuvent laisser passer/ignore le passage de boules aux couleurs identiques. La difficulté augmenterait en fonction du nombre et du mouvement des plateformes.
 
+#### Sphère
+
+Dans cette version, le canon tourne autour d'une sphère centrale. Les boules s'y accumulent comme dans le jeu traditionnel. Lorsque le temps touche à sa fin, la sphère centrale explose et l'on se dirige de l'avant dans l'espace jusqu'au prochain niveau. Ces prochaines épreuves peuvent se différencier  par une sphère qui bougent et qui ne reste pas fixe au centre de l'écran ou par l'utilisation de plusieurs sphères opérant des séquences de mouvements variées. 
  
 
  
