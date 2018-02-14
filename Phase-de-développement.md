@@ -18,18 +18,18 @@ Je vois cette idée plus réalisable dans un environnement 2D. Le jeu aurait la 
 
 #### Sphère
 
-Dans cette version, le canon tourne autour d'une sphère centrale. Les boules s'y accumulent comme dans le jeu traditionnel. Lorsque le temps touche à sa fin, la sphère centrale explose et l'on se dirige de l'avant dans l'espace jusqu'au prochain niveau. Ces prochaines épreuves peuvent se différencier  par une sphère qui bougent et qui ne reste pas fixe au centre de l'écran ou par l'utilisation de plusieurs sphères opérant des séquences de mouvements variées. 
+Dans cette version, le canon tourne autour d'une sphère centrale. Les boules s'y accumulent comme dans le jeu traditionnel. Lorsque le temps touche à sa fin, la sphère centrale explose et l'on se dirige de l'avant dans l'espace jusqu'au prochain niveau. Ces prochaines épreuves peuvent se différencier  par une sphère qui bouge et qui ne reste pas fixe au centre de l'écran ou par l'utilisation de plusieurs sphères opérant des séquences de mouvements variées. 
 
 #### La forge
 
-Ce concept met de l'avant la rapidité et les réflexes du joueur. Le canon se trouve ici à gauche de l'écran et avance vers la droite. Un mur de balles bloque le passage et c'est au joueur de libérer le chemin avant que le canon fonce dans l'impasse. Le contexte serait dans une mine ou le canon est en fait l'embout d'une forge géante. Après trois niveaux qui s'accélère à chaque checkpoint, la forge aboutit dans une salle remplie de pierres précieuses. Il serait intéressant d'avoir en plus des effets sonores et une bande son qui renforcerait l'ambiance stressante et le rythme du jeu. 
+Ce concept met de l'avant la rapidité et les réflexes du joueur. Le canon se trouve ici à gauche de l'écran et avance vers la droite. Un mur de balles bloque le passage et c'est au joueur de libérer le chemin avant que le canon fonce dans l'impasse. Le contexte serait dans une mine ou le canon est en fait l'embout d'une forge géante. Après trois niveaux qui s'accélèrent à chaque checkpoint, la forge aboutit dans une salle remplie de pierres précieuses. Il serait intéressant d'avoir en plus des effets sonores et une bande-son qui renforcerait l'ambiance stressante et le rythme du jeu. 
  
 # Meh...
 
-Alors voilà. Après avoir entamé mes esquisses sur ces idées afin de décider laquelle sera la plus attirante ou la plus amusante, je me suis vite rendu compte qu'aucune d'entre elles m'attirent réellement. À cet instant, j'ai pris la décision de larguer toutes mes planches réalisées jusqu'à présent et de revenir sur ma conceptualisation. En effet, le grand problème avec mes propositions était qu'elles ne se différenciaient pas vraiment d'un jeu traditionnel de **Bubble Puzzle**. Bien que je comprends l'utilité d'apprendre les notions de base de Unity grâce à son gameplay simpliste, je ne suis pas intéresser à cloner ce type de jeu comme cela a été fait des centaines de fois sur le marché. 
+Alors voilà. Après avoir entamé mes esquisses sur ces idées afin de décider laquelle sera la plus attirante ou la plus amusante, je me suis vite rendu compte qu'aucune d'entre elles ne m'attire réellement. À cet instant, j'ai pris la décision de larguer toutes mes planches réalisées jusqu'à présent et de revenir sur ma conceptualisation. En effet, le grand problème avec mes propositions était qu'elles ne se différenciaient pas vraiment d'un jeu traditionnel de **Bubble Puzzle**. Bien que je comprends l'utilité d'apprendre les notions de base de Unity grâce à son gameplay simpliste, je ne suis pas intéressé à cloner ce type de jeu comme cela a été fait des centaines de fois sur le marché. 
 
-Je suis conscient des contraintes du projet, mais je tiens tout de même à expérimenter sur les mécaniques du jeu afin d'offrir un **Bubble Puzzle** unique. Cela aura sans nul doute comme conséquence de devoir recommencer le jeu du début (de ne pas utiliser le travaille fait en classe jusqu'à présent). Toutefois, j'ai confiance en mes habiletés dans Unity. De recommencer du début ne me fait pas peur. 
+Je suis conscient des contraintes du projet, mais je tiens tout de même à expérimenter sur les mécaniques du jeu afin d'offrir un **Bubble Puzzle** unique. Cela aura sans nul doute comme conséquence de devoir recommencer le jeu du début (de ne pas utiliser le travail fait en classe jusqu'à présent). Toutefois, j'ai confiance en mes habiletés dans Unity. De recommencer du début ne me fait pas peur. 
 
 # Détruire pour mieux rebâtir
 
-  
+Avant de me lancer sur une nouvelle proposition, je tenais à détruire le jeu bâti jusqu'à présent. Bon, peut-être détruire est un mot trop fort, mais disons que rendre le jeu injouable serait plus approprié.
