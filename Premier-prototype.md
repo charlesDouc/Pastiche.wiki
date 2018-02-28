@@ -2,5 +2,7 @@
 
 # Développement
 
-Puisque j'ai décidé à la dernière minute de changer complètement le concept de mon jeu, je voulais rester réaliste pour mon premier prototype. C'est pourquoi j'ai fait en premier lieux des tests visuels qui exploitent l'environnement 3D du jeu. Mon but n'était pas de concevoir un prototype jouable, mais bien de trouver des effets esthétiques intéressants qui pourront m'être utile dans mon jeu final. 
+Puisque j'ai décidé à la dernière minute de changer complètement le concept de mon jeu, je voulais rester réaliste pour mon premier prototype. C'est pourquoi j'ai fait en premier lieux des tests visuels qui exploitent l'environnement 3D du jeu. Mon but n'était pas de concevoir un prototype jouable, mais bien de trouver des effets esthétiques intéressants qui pourront m'être utile dans mon jeu final.
+
+ 
 
