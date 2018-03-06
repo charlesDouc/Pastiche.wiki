@@ -14,6 +14,6 @@ Enfin, j'ai décidé de changer un peu l'esthétique du jeu pour que celui-ci so
 
 # Le prototype
 
-![]()
-![]()   
+![](https://github.com/charlesDouc/Pastiche/blob/master/Screenshots/firstPrototype_one.png)
+![](https://github.com/charlesDouc/Pastiche/blob/master/Screenshots/firstPrototype_two.png)   
 
