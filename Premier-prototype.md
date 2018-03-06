@@ -4,5 +4,7 @@
 
 Puisque j'ai décidé à la dernière minute de changer complètement le concept de mon jeu, je voulais rester réaliste pour mon premier prototype. C'est pourquoi j'ai fait en premier lieux des tests visuels qui exploitent l'environnement 3D du jeu. Mon but n'était pas de concevoir un prototype jouable, mais bien de trouver des effets esthétiques intéressants qui pourront m'être utile dans mon jeu final.
 
+J'ai tout d’abord utilisé le prototype conçu en classe comme modèle de base dans cette phase de recherches. Puisque je veux exploiter la troisième dimension, j'ai tout de suite enlevé les murs qui bloquent accès aux projectiles de continuer leur parcours dans le néant. Déjà à cet instant, il était satisfaisant de pouvoir tirer sans contrainte dans l'environnement et de voir la physique simulé s'appliquer sur les objets. 
+
  
 
