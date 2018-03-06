@@ -17,3 +17,8 @@ Enfin, j'ai décidé de changer un peu l'esthétique du jeu pour que celui-ci so
 ![](https://github.com/charlesDouc/Pastiche/blob/master/Screenshots/firstPrototype_one.png)
 ![](https://github.com/charlesDouc/Pastiche/blob/master/Screenshots/firstPrototype_two.png)   
 
+J'ai fait deux scène différentes pour le prototype. Une avec et sans plateforme. Dans la première, je trouvais intéressant l'idée d'avoir plusieurs plateforme en profondeur créant des obstacles pour les projectiles du même niveaux. Toutefois, je voulais aussi une version où les objets auraient plus de liberté. C'est à ce que sert la deuxième scène. Celle-ci illustre clairement les îlots créés par les balles qui se suivent de trop prêt ou qui rentre tout simplement en collision dans les airs. Il est à noter que dans les deux version, j'ai supprimé le *plancher* afin que les balles puissent continuer leur parcours dans le néant. Pour des questions de performance, toute les balles sont dotés d'une fonction d'auto-destruction lorsqu'elle passe une certaine valeur de **-Y** (hors de l'écran). Toutefois, cela n'empêchera pas le programme de ralentir si l'utilisateur tire trop de projectiles à la fois (et je ne voulais pas mettre une restriction sur le sujet).
+
+# Prochaine étape
+
+ 
