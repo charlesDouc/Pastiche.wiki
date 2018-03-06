@@ -51,4 +51,6 @@ Par contre, ces jeux utilisant le *SCUMM* demeurent principalement des **Points 
 Et c’est à ce moment que les choses deviennent intéressantes. Peut-être que cela paraît absurde, mais je ne connais pas personnellement de **Bubble Puzzle** utilisant une mécanique de jeu centrée sur des lignes de commande. Je vois déjà vos craintes monter en vous en lisant ces dernières lignes, mais je crois qu’il est possible de monter ce type de jeu tout en respectant les contraintes du projet. Je crois que grâce à ce concept, je pourrais me dissocier de l’allure habituelle que prennent les Bubble Puzzle. Essayant en même temps de changer la façon habituelle d’interagir avec ce type de jeu. Je comprends que ce n’est pas un chemin recommandé, mais je tiens à créer quelque chose de plus personnel et qui va à la fois pousser mes connaissances techniques. Cela serait la première fois que j’aurais à jouer avec des *strings* et beaucoup d’éléments UI. 
 
 Ce sera un vrai challenge pour moi. Je dois sûrement avoir *overscope* le projet, mais c’est plus fort que moi. Je tiens à expérimenter, approfondir mes connaissances et proposer quelque chose d’unique. Souhaitez-moi bonne chance! 
+
+Voir le **[premier prototype](https://github.com/charlesDouc/Pastiche/wiki/Premier-prototype)**.
  
