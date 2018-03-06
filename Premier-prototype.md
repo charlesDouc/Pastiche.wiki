@@ -21,4 +21,4 @@ J'ai fait deux scène différentes pour le prototype. Une avec et sans plateform
 
 # Prochaine étape
 
- 
+C'était bien amusant, mais maintenant il est temps de ce mettre au travail. Je compte définitivement garder l'aspect de profondeur de ce premier prototype pour mon jeu final. Ma prochaine étape sera de vraiment mettre l'emphase sur une nouvelle façon de joueur à un Bubble Puzzle. 
