@@ -21,4 +21,11 @@ J'ai fait deux scène différentes pour le prototype. Une avec et sans plateform
 
 # Prochaine étape
 
-C'était bien amusant, mais maintenant il est temps de ce mettre au travail. Je compte définitivement garder l'aspect de profondeur de ce premier prototype pour mon jeu final. Ma prochaine étape sera de vraiment mettre l'emphase sur une nouvelle façon de joueur à un Bubble Puzzle. 
+C'était bien amusant, mais maintenant il est temps de ce mettre au travail. Je compte définitivement garder l'aspect de profondeur de ce premier prototype pour mon jeu final. Ma prochaine étape sera de vraiment mettre l'emphase sur une nouvelle façon de jouer à un Bubble Puzzle. C'est un genre connu depuis bien longtemps et qui est encore très présent dans les applications mobiles. Je n'envisage pas la tâche facile.
+
+Par ailleurs, c'était la première et la dernière fois que j'utilisait le prototype conçu en classe. Pour des raison mécaniques et esthétiques, il sera plus facile et logique de recommencer le prototype du début. J'ai bien hâte de me lancer dans l'inconnu et d'expérimenter de nouvelles choses. 
+
+Enfin, ce premier prototype n'aura pas d'impact direct avec le contenu final de mon projet. Il aura toutefois aidé à comprendre ce que pourrait avoir l'air un Bubble Puzzle qui exploite à 100% un environnement 3D. J'espère que ma version finale ne sera pas aussi chaotique que les deux scènes présentées ici. Je crois qu'un juste équilibre est possible et peut rester tout aussi spectaculaire, intéressant et utile (pas juste un élément esthétique). 
+
+Sur ce, cela fait le tour de mon premier prototype.
+Voir mon [deuxième prototype](https://github.com/charlesDouc/Pastiche/wiki/Deuxieme-prototype). 
