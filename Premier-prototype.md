@@ -4,7 +4,9 @@
 
 Puisque j'ai décidé à la dernière minute de changer complètement le concept de mon jeu, je voulais rester réaliste pour mon premier prototype. C'est pourquoi j'ai fait en premier lieux des tests visuels qui exploitent l'environnement 3D du jeu. Mon but n'était pas de concevoir un prototype jouable, mais bien de trouver des effets esthétiques intéressants qui pourront m'être utile dans mon jeu final.
 
-J'ai tout d’abord utilisé le prototype conçu en classe comme modèle de base dans cette phase de recherches. Puisque je veux exploiter la troisième dimension, j'ai tout de suite enlevé les murs qui bloquent accès aux projectiles de continuer leur parcours dans le néant. Déjà à cet instant, il était satisfaisant de pouvoir tirer sans contrainte dans l'environnement et de voir la physique simulé s'appliquer sur les objets. 
+J'ai tout d’abord utilisé le prototype conçu en classe comme modèle de base dans cette phase de recherches. Puisque je veux exploiter la troisième dimension, j'ai tout de suite enlevé les murs qui bloquent accès aux projectiles de continuer leur parcours dans le néant. Déjà à cet instant, il était satisfaisant de pouvoir tirer sans contrainte dans l'environnement et de voir la physique simulée s'appliquer sur les objets. Toutefois, ce n'était pas assez.
+
+C'est alors que je me suis mis à dupliquer le modèle sur la même rangée, sans enlever par contre les contrôles de l'utilisateurs sur tous les nouveaux canons qui ont été créé. Ainsi, chaque fois que le joueur appui sur le détonateur, c'est bien une dizaine de projectiles qui sont propulsé simultanément dans les aires et qui sont par la suite géré par la physique. À ce moment, de drôles d'effets commençaient à se produire. Si l'utilisateur appuyait sans relâche sur la touche espace, les balles se suivaient de proche et parfois, rentraient en collisions ensemble, créant par la suite de petits îlots flottants. Le jeu semblait déjà brisé, mais je voulais aller encore plus loin. 
 
  
 
