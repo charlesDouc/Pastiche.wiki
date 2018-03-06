@@ -28,4 +28,4 @@ Par ailleurs, c'était la première et la dernière fois que j'utilisait le prot
 Enfin, ce premier prototype n'aura pas d'impact direct avec le contenu final de mon projet. Il aura toutefois aidé à comprendre ce que pourrait avoir l'air un Bubble Puzzle qui exploite à 100% un environnement 3D. J'espère que ma version finale ne sera pas aussi chaotique que les deux scènes présentées ici. Je crois qu'un juste équilibre est possible et peut rester tout aussi spectaculaire, intéressant et utile (pas juste un élément esthétique). 
 
 Sur ce, cela fait le tour de mon premier prototype.
-Voir le **[deuxième prototype](https://github.com/charlesDouc/Pastiche/wiki/Deuxieme-prototype)**. 
+Voir le **[deuxième prototype](https://github.com/charlesDouc/Pastiche/wiki/Deuxième-prototype)**. 
