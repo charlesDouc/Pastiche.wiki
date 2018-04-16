@@ -3,4 +3,4 @@
 * [**Premier prototype**](https://github.com/charlesDouc/Pastiche/wiki/Premier-prototype)
 * [**Deuxième prototype**](https://github.com/charlesDouc/Pastiche/wiki/Deuxième-prototype)
 * **Troisième prototype**
-* **Jeu final**
+* [**Jeu final**](https://github.com/charlesDouc/Pastiche/wiki/Jeu-Final)
