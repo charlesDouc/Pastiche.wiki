@@ -6,4 +6,4 @@ Bienvenue dans mon *Design Journal* sur le jeu Pastiche. J'ai séparé ce docume
 * [Premier prototype](https://github.com/charlesDouc/Pastiche/wiki/Premier-prototype)
 * [Deuxième prototype](https://github.com/charlesDouc/Pastiche/wiki/Deuxième-prototype) (Alpha test)
 * [Troisième prototype](https://github.com/charlesDouc/Pastiche/wiki/Troisième-Prototype) (Beta test)
-* Jeu final 
+* [Jeu final](https://github.com/charlesDouc/Pastiche/wiki/Jeu-Final)
